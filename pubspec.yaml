@@ -1,0 +1,56 @@
+name: fellous_clinic
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.5.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  get: ^4.6.6
+  logger: ^2.4.0
+  path_provider: ^2.1.4
+  intl:
+  lottie: ^3.1.2
+  hive: 
+  hive_flutter: 
+  pdf: ^3.11.1
+  printing: 
+  flutter_launcher_icons: ^0.13.1
+  window_manager: ^0.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  hive_generator: 
+  build_runner: 
+flutter_launcher_icons: 
+  windows:
+    generate: true
+    image_path: "assets/icon/icon.png"
+    icon_size: 256 # min:48, max:256, default: 48
+ 
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Nunito
+      fonts: 
+        - asset: assets/fonts/Nunito-Regular.ttf
+          weight: 200
+        - asset: assets/fonts/Nunito-Medium.ttf
+          weight: 300
+        - asset: assets/fonts/Nunito-SemiBold.ttf
+          weight: 400
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700  
+  assets:
+    - assets/fonts/
+    - assets/logo/
+    - assets/icons/
+    - assets/json/animation/
+    - assets/medecins/ 
+    - assets/icon/
